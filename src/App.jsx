@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { Atom } from 'react-loading-indicators'
+import './App.css'
 
 function App() {
   let [city, setCity] = useState("")
@@ -57,6 +58,7 @@ function App() {
   return (
     <>
     <div className="container">
+      <div className="card">
       <h1>Weather App</h1>
       <input value={city}
         onKeyDown={(e) => {
@@ -91,6 +93,7 @@ function App() {
 
       }
       </div>
+        </div>
     </>
   )
 }
