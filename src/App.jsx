@@ -1,11 +1,13 @@
 import React, { useState } from 'react'
+import { Atom } from 'react-loading-indicators'
 
 function App() {
   let [city,setCity] =useState("")
-  // console.log(city);
+
   let [weather,setWeather] = useState(null)
 
-  let[state,setState] = useState(false)
+  let[loading,setLoading] = useState(false)
+  let [error,setError]  = useState("")
 
   function searchWeather(){
     setState(true)
@@ -14,14 +16,17 @@ function App() {
       fetch(url)
         .then((response)=>{
           return response.json()
-          // console.log(response);
+         
           
         }).then((data)=>{
           setWeather(data)
-          setState(false)
+          console.log(data);
           
+     setTimeout(() => {
+        setState(false);
+    }, 2000);
           console.log(weather);
-          console.log(state);
+          console.log(loading);
           
         })
   }
@@ -36,7 +41,8 @@ function App() {
     type="text" 
     placeholder='Enter Your City' />
     <button onClick={()=>{searchWeather()}}>Search</button>
-     { state ?( <h1>Loading....</h1>):
+     {/* { state ?( <h1>Loading....</h1>): */}
+     { state ?( <Atom color="#002cff" size="large" text="" textColor="#1412ff" />):
      <>
      <h2>City: {weather?.name}</h2>
      <h3>Temperature🌡️ : {weather?.main.temp}°C </h3>
