@@ -88,15 +88,15 @@ function App() {
                   <div className="details">
                     <div className="detail-box">
                       <h4>💧 Humidity</h4>
-                      <p>{weather?.main.humidity}%</p>
+                      <p>{weather?.main?.humidity}%</p>
                     </div>
                     <div className='detail-box'>
-                      <h4>🌬 Wind</h4>
-                      <p>{weather?.main.pressure}hPa</p>
+                      <h4>🌡 Pressure</h4>
+                      <p>{weather?.main?.pressure}hPa</p>
                     </div>
                     <div className="detail-box">
-                      <h4>🌡 Pressure</h4>
-                      <p>Wind Speed: {weather?.wind.speed}km/h</p>
+                      <h4>🌬 Wind</h4>
+                      <p>{weather?.wind.speed}km/h</p>
                     </div>
                     <div className="detail-box">
                       <h4>☁️ Weather</h4>
