@@ -4,8 +4,7 @@
     align-items: center; 
     height: 100vh;
     flex-direction: column;
-    /* background-color: #dbeafe; */
-    /* background-color: skyblue; */
+
     background: linear-gradient(135deg, #74ebd5, #9face6);
 }
 .card{
@@ -20,7 +19,7 @@ h1{
     text-align: center;
     color: #1e3a8a;
     font-size: 2.2rem;
-    margin-bottom: 3px;
+    margin-bottom: 20px;
 }
 input{
     border:2px solid #1e3a8a;
@@ -44,3 +43,36 @@ button{
 button:hover{
     background-color: #1d4ed8;
 }
+.search-box{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.city{
+    font-size: 2rem;
+    text-align: center;
+    color: #1e3a8a;
+    margin: 10px 0;
+}
+.temp{
+    text-align: center;
+    font-size: 3rem;
+    color: #111827 ;
+    font-weight: bold;
+    margin: 5px 0;
+}
+.condition{
+    text-align: center;
+    font-size: 2rem;
+    color: #6b7280;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+img{
+    display: block;
+    margin: 0 auto;
+}
+/* .details{
+    display: grid;
+} */
