@@ -74,10 +74,11 @@ function App() {
           </div>
 
 
-          {loading ? (<Atom color="#002cff" size="large" text="" textColor="#1412ff" />) : (
-
+          {loading ? (
+            <div className="loader"><Atom color="#002cff" size="large" text="" textColor="#1412ff" /> </div>) : (
+             
             <>
-              {error && <h2>{error}</h2>}
+              {error && <div className="error"><h2>{error}</h2> </div>}
 
               {weather && (
                 <>
