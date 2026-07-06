@@ -111,14 +111,7 @@ input:focus{
     align-items: center;
     min-height: 300px;
 }
-/* .error{
-    color:  #dc2626;
-    text-align: center;
-    font-size: 1.1rem;
-    text-transform: capitalize;
-    font-weight: 600;
-    margin-top: 30px;
-} */
+
 
 .error{
     background-color: #fee2e2;

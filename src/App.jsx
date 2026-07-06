@@ -38,13 +38,6 @@ function App() {
             setLoading(false)
             setError("")
           }
-
-          //  setTimeout(() => {
-          //     setLoading(false);
-          // }, 2000);
-          console.log(weather);
-          // console.log(loading);
-
         }).catch((err) => {
           setLoading(false)
           setWeather(null)
